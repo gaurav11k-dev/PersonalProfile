@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal Portfolio of Gaurav K Gupta - Software Engineer, AI/ML Researcher & Interoperability Specialist. Co-Founder of MyEvaluationPal.">
+    <title>Gaurav K Gupta | Software Engineer & AI Researcher</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Mouse Cursor Effect -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-glow"></div>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>Gaurav<span class="logo-dot">.</span>G<span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#about" class="nav-item">About</a>
+                <a href="#skills" class="nav-item">Skills</a>
+                <a href="#projects" class="nav-item">Projects</a>
+                <a href="#experience" class="nav-item">Experience</a>
+                <a href="#publications" class="nav-item">Publications</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Switcher -->
+                <button id="theme-toggle" class="btn-icon" aria-label="Toggle Dark/Light Mode">
+                    <!-- Moon Icon SVG -->
+                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                    <!-- Sun Icon SVG -->
+                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M22 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                </button>
+                
+                <!-- Mobile Menu Button -->
+                <button id="menu-toggle" class="btn-icon mobile-toggle" aria-label="Toggle Menu">
+                    <svg class="icon-menu" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+                    <svg class="icon-close" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;"><line x1="18" x2="6" y1="6" y2="18"/><line x1="6" x2="18" y1="6" y2="18"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div class="mobile-nav" id="mobile-nav">
+        <a href="#about" class="mobile-nav-item">About</a>
+        <a href="#skills" class="mobile-nav-item">Skills</a>
+        <a href="#projects" class="mobile-nav-item">Projects</a>
+        <a href="#experience" class="mobile-nav-item">Experience</a>
+        <a href="#publications" class="mobile-nav-item">Publications</a>
+        <a href="#contact" class="mobile-nav-item">Contact</a>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg-glow"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge fade-in">
+                        <span class="badge-dot"></span> Available for engineering & research collaborations
+                    </div>
+                    <h1 class="hero-title fade-in">
+                        Hi, I'm <span class="gradient-text">Gaurav K. Gupta</span>
+                    </h1>
+                    <h2 class="hero-subtitle fade-in">
+                        I am a <span id="typewriter" class="typewriter-text"></span><span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-desc fade-in">
+                        Software engineer and AI researcher specializing in healthcare interoperability standards (HL7/FHIR), large language model diagnostics, and scalable backend architectures.
+                    </p>
+                    <div class="hero-actions fade-in">
+                        <a href="assets/Gaurav_K_Gupta_Resume.docx" class="btn btn-primary" download>
+                            <span>Download Resume</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+                        </a>
+                        <a href="#projects" class="btn btn-secondary">
+                            <span>View Projects</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                        </a>
+                        <a href="#publications" class="btn btn-secondary">
+                            <span>Publications</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual fade-in">
+                    <div class="hero-graphic-container">
+                        <!-- Glass card frame with premium look -->
+                        <div class="glass-card hero-card">
+                            <div class="card-dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <div class="code-snippet">
+                                <span class="code-keyword">const</span> researcher = {
+                                    name: <span class="code-string">'Gaurav K Gupta'</span>,
+                                    domains: [<span class="code-string">'AI/ML'</span>, <span class="code-string">'FHIR/HL7'</span>, <span class="code-string">'Backend'</span>],
+                                    role: <span class="code-string">'COO & Co-Founder at MyEvaluationPal'</span>,
+                                    publications: <span class="code-boolean">12</span>,
+                                    codeBase: [<span class="code-string">'Java'</span>, <span class="code-string">'Python'</span>, <span class="code-string">'C#'</span>, <span class="code-string">'JS'</span>]
+                                };
+                                <br><br>
+                                <span class="code-comment">// Advancing digital diagnostics & health data</span>
+                                <span class="code-keyword">function</span> <span class="code-function">solveHealthcare</span>() {
+                                    console.log(<span class="code-string">"Interoperability initialized."</span>);
+                                }
+                            </div>
+                        </div>
+                        <div class="hero-shape shape-1"></div>
+                        <div class="hero-shape shape-2"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+                <span class="scroll-text">Scroll Down</span>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-bar"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-image-wrapper">
+                        <div class="about-image-container">
+                            <img src="assets/avatar.png" alt="Gaurav K Gupta Portrait" class="about-image">
+                            <div class="about-image-border"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-text-content">
+                        <h3 class="about-heading">Bridging Software Engineering and AI Research</h3>
+                        <p class="about-paragraph">
+                            I am a computer scientist and software engineer with a dual focus on building robust, interoperable healthcare systems and researching advanced machine learning architectures. Currently based in Youngstown, Ohio, I serve as a Software Engineer at the Lake County Health Department and the Co-Founder & COO of MyEvaluationPal.
+                        </p>
+                        <p class="about-paragraph">
+                            My work spans integrating critical healthcare data standards (HL7 and FHIR), deploying secure containerized services via Docker/AWS, and publishing peer-reviewed research on large language models (LLMs) in clinical disease diagnostics. I am also an active peer reviewer for prominent journals including <em>BMJ Digital Health & AI</em>, <em>SoftwareX</em>, and <em>Frontiers Journal</em>.
+                        </p>
+                        
+                        <div class="about-stats">
+                            <div class="stat-card">
+                                <span class="stat-number">4+</span>
+                                <span class="stat-label">Years Experience</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-number">12</span>
+                                <span class="stat-label">Publications</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-number">9+</span>
+                                <span class="stat-label">Reviewed Journals</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Technical Expertise</h2>
+                    <div class="section-bar"></div>
+                </div>
+                
+                <div class="skills-grid">
+                    <div class="skills-category-card glass-card">
+                        <div class="skills-category-header">
+                            <!-- Server SVG -->
+                            <svg class="skills-cat-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></svg>
+                            <h3>Backend & Interoperability</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Java / Spring Boot</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">C# / .NET / Python</span>
+                                    <span class="skill-percent">88%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 88%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">HL7 / FHIR Integration</span>
+                                    <span class="skill-percent">95%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 95%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">SQL (MS SQL, Postgres)</span>
+                                    <span class="skill-percent">92%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 92%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-category-card glass-card">
+                        <div class="skills-category-header">
+                            <!-- Brain SVG -->
+                            <svg class="skills-cat-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M12 5v14"/></svg>
+                            <h3>AI & Data Science</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Large Language Models (LLMs)</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Machine Learning (TensorFlow/Torch)</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Data Analysis (Pandas, NumPy, R)</span>
+                                    <span class="skill-percent">88%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 88%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Prompt Engineering</span>
+                                    <span class="skill-percent">95%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 95%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-category-card glass-card">
+                        <div class="skills-category-header">
+                            <!-- CPU SVG -->
+                            <svg class="skills-cat-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M9 1v3"/><path d="M15 1v3"/><path d="M9 20v3"/><path d="M15 20v3"/><path d="M20 9h3"/><path d="M20 15h3"/><path d="M1 9h3"/><path d="M1 15h3"/></svg>
+                            <h3>Frameworks & Workflow</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Docker & Containerization</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">TypeScript / Angular / React</span>
+                                    <span class="skill-percent">82%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 82%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">AWS & Cloud Storage</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 80%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Rhapsody Integration Engine</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Selected Projects</h2>
+                    <div class="section-bar"></div>
+                </div>
+
+                <!-- Projects Filter -->
+                <div class="projects-filter">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="development">Development</button>
+                    <button class="filter-btn" data-filter="research">Research & Systems</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card" data-category="development">
+                        <div class="project-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="MyEvaluationPal Platform" class="project-img">
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <a href="https://myevaluationpal.com" target="_blank" class="project-link" aria-label="Visit MyEvaluationPal">
+                                        <!-- External Link SVG -->
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">Development & Startup</span>
+                            <h3 class="project-title">MyEvaluationPal Platform</h3>
+                            <p class="project-desc">Co-Founder and COO. Architecting and developing an AI-driven platform for academic institutions designed to automate manual university workflows and daily administrative procedures.</p>
+                            <div class="project-tech">
+                                <span>AI Workflows</span>
+                                <span>Python</span>
+                                <span>FastAPI</span>
+                                <span>Architecture</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card" data-category="research">
+                        <div class="project-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80" alt="Large Language Model Diagnostics Chatbot" class="project-img">
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <a href="https://arxiv.org" target="_blank" class="project-link" aria-label="View arXiv preprint">
+                                        <!-- Book Open SVG -->
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">Research</span>
+                            <h3 class="project-title">LLM Clinical Diagnostics Chatbot</h3>
+                            <p class="project-desc">Designed and deployed an intelligent chatbot system leveraging advanced large language models to assist with symptoms classification of common illnesses. Integrated real-time responses and user logs analytics.</p>
+                            <div class="project-tech">
+                                <span>LLMs</span>
+                                <span>Clinical QA</span>
+                                <span>Python</span>
+                                <span>Vector DB</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card" data-category="development">
+                        <div class="project-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Microservices Shopping Platform" class="project-img">
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <a href="http://github.com/gkgupta11k" target="_blank" class="project-link" aria-label="View Code">
+                                        <!-- GitHub SVG -->
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">Development</span>
+                            <h3 class="project-title">Microservices E-Commerce & PWA</h3>
+                            <p class="project-desc">Developed a highly scalable, containerized store platform utilizing a Spring Boot backend and Angular frontend. Integrated GraphQL API queries, AWS storage, Docker deployment steps, and PWA capabilities.</p>
+                            <div class="project-tech">
+                                <span>Spring Boot</span>
+                                <span>Angular</span>
+                                <span>GraphQL</span>
+                                <span>Docker</span>
+                                <span>AWS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card glass-card" data-category="research">
+                        <div class="project-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80" alt="Prompt Engineering Field Tool" class="project-img">
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <a href="#" class="project-link" aria-label="View Project">
+                                        <!-- External Link SVG -->
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-category">Research & Dev</span>
+                            <h3 class="project-title">Prompt Engineering Field Portal</h3>
+                            <p class="project-desc">Designed and deployed a responsive application for engineering fields, yielding structured real-time prompts, user interaction logs, and live telemetry feeds integration.</p>
+                            <div class="project-tech">
+                                <span>Prompt Engineering</span>
+                                <span>JavaScript</span>
+                                <span>REST APIs</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Professional Journey</h2>
+                    <div class="section-bar"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">July 2022 - Present</div>
+                        <div class="timeline-content glass-card">
+                            <h3 class="timeline-role">Software Engineer & Interoperability PM</h3>
+                            <h4 class="timeline-company">Lake County Health Department</h4>
+                            <p class="timeline-desc">Spearheading integration workflows employing the Rhapsody Integration Engine, HL7, and FHIR specifications. Maintaining backend systems in C#, Java, and Python. Orchestrating data migrations utilizing complex SQL routines and stored procedures, and containerizing deployment steps via Docker.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">June 2023 - Present</div>
+                        <div class="timeline-content glass-card">
+                            <h3 class="timeline-role">COO & Co-Founder</h3>
+                            <h4 class="timeline-company">MyEvaluationPal</h4>
+                            <p class="timeline-desc">Overseeing design, core algorithms, and operations for an AI-focused product targeted at optimizing manual administrative tasks and operations across university structures.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Jan 2022 - May 2022</div>
+                        <div class="timeline-content glass-card">
+                            <h3 class="timeline-role">Research Assistant & Developer</h3>
+                            <h4 class="timeline-company">Computer Science Dept, Youngstown State University</h4>
+                            <p class="timeline-desc">Developed software tools and analyzed time series missing values utilizing the SoftImpute algorithm. Assisted in algorithmic assessments and software deployment optimizations.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 4 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Aug 2018 - May 2022</div>
+                        <div class="timeline-content glass-card">
+                            <h3 class="timeline-role">B.S. in Computer Science & Mathematics</h3>
+                            <h4 class="timeline-company">Youngstown State University (STEM College)</h4>
+                            <p class="timeline-desc">Graduated with a GPA of 3.56. Conducted undergraduate research in time-series data imputation using the SoftImpute algorithm. Recipient of the YSU International Scholar Award and YSU Foundation Scholar Award. Consistently named to the Dean's and President's Lists for academic excellence. Elected as an Associate Member of Sigma Xi for outstanding research achievements.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Publications Section -->
+        <section id="publications" class="publications-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Research Publications</h2>
+                    <div class="section-bar"></div>
+                </div>
+
+                <div class="publications-list">
+                    <!-- Pub 1 -->
+                    <div class="pub-card glass-card">
+                        <div class="pub-badge">2025</div>
+                        <div class="pub-content">
+                            <h3 class="pub-title">Digital Diagnostics: The Potential of Large Language Models in Recognizing Symptoms of Common Illnesses</h3>
+                            <p class="pub-authors">Gupta, G. K., Singh, A., Manikandan, S. V., & Ehtesham, A.</p>
+                            <p class="pub-journal">Published in: <strong>AI</strong>, 6(1), 13</p>
+                            <a href="https://doi.org/10.3390/ai6010013" target="_blank" class="pub-link-btn">
+                                <span>Read Paper</span>
+                                <!-- External Link SVG -->
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Pub 2 -->
+                    <div class="pub-card glass-card">
+                        <div class="pub-badge">2025</div>
+                        <div class="pub-content">
+                            <h3 class="pub-title">Exploring Secure Machine Learning Through Payload Injection and FGSM Attacks on ResNet-50</h3>
+                            <p class="pub-authors">Gupta, G. K., Singh, A., Niroula, S., & Yadav, B.</p>
+                            <p class="pub-journal">Presented at: <strong>IEEE Silicon Valley Cybersecurity Conference (SVCC 2025)</strong></p>
+                            <a href="https://doi.org/10.1109/SVCC65277.2025.11133652" target="_blank" class="pub-link-btn">
+                                <span>Read Paper</span>
+                                <!-- External Link SVG -->
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Pub 3 -->
+                    <div class="pub-card glass-card">
+                        <div class="pub-badge">2025</div>
+                        <div class="pub-content">
+                            <h3 class="pub-title">A Systematic Literature Review on SWOT Analysis of Prompt Engineering Techniques</h3>
+                            <p class="pub-authors">Gupta, G. K., Singh, A., Ehtesham, A., Kumar, S., & Chatta, N. K.</p>
+                            <p class="pub-journal">Published in: <strong>IEEE Transactions on Artificial Intelligence</strong></p>
+                            <a href="https://doi.org/10.1109/TAI.2025.3626467" target="_blank" class="pub-link-btn">
+                                <span>Read Paper</span>
+                                <!-- External Link SVG -->
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Pub 4 -->
+                    <div class="pub-card glass-card">
+                        <div class="pub-badge">2025</div>
+                        <div class="pub-content">
+                            <h3 class="pub-title">A Survey of Agent Interoperability Protocols: Model Context Protocol (MCP), Agent Communication Protocol (ACP), and Agent Networks</h3>
+                            <p class="pub-authors">Gupta, G. K., Singh, A., Ehtesham, A., & Kumar, S.</p>
+                            <p class="pub-journal">Published in: <strong>arXiv preprint arXiv:2505.02279</strong></p>
+                            <a href="https://arxiv.org/abs/2505.02279" target="_blank" class="pub-link-btn">
+                                <span>Read Paper</span>
+                                <!-- External Link SVG -->
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Pub 5 -->
+                    <div class="pub-card glass-card">
+                        <div class="pub-badge">2025</div>
+                        <div class="pub-content">
+                            <h3 class="pub-title">LLMs in Disease Diagnosis: A Comparative Study of DeepSeek-R1 and O3 Mini Across Chronic Health Conditions</h3>
+                            <p class="pub-authors">Gupta, G. K., Singh, A., Niroula, S., & Acharya, N.</p>
+                            <p class="pub-journal">Published in: <strong>arXiv preprint arXiv:2503.10486</strong></p>
+                            <a href="https://arxiv.org/abs/2503.10486" target="_blank" class="pub-link-btn">
+                                <span>Read Paper</span>
+                                <!-- External Link SVG -->
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Pub 6 -->
+                    <div class="pub-card glass-card">
+                        <div class="pub-badge">2025</div>
+                        <div class="pub-content">
+                            <h3 class="pub-title">LLM-Based Support for Diabetes Diagnosis: Opportunities, Scenarios, and Challenges with GPT-5</h3>
+                            <p class="pub-authors">Gupta, G. K., Acharya, N., & Pande, P.</p>
+                            <p class="pub-journal">Published in: <strong>arXiv preprint arXiv:2509.21450</strong></p>
+                            <a href="https://arxiv.org/abs/2509.21450" target="_blank" class="pub-link-btn">
+                                <span>Read Paper</span>
+                                <!-- External Link SVG -->
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Pub 7 -->
+                    <div class="pub-card glass-card">
+                        <div class="pub-badge">2025</div>
+                        <div class="pub-content">
+                            <h3 class="pub-title">Assessing the Efficiency of Load Balancing Algorithms in Kubernetes-Based Microservices Architectures: An Experimental Approach</h3>
+                            <p class="pub-authors">Gupta, G. K., Acharya, N., & Singh, A. K.</p>
+                            <p class="pub-journal">Published in: <strong>International Journal of Cloud Computing & Microservices</strong></p>
+                        </div>
+                    </div>
+
+                    <!-- Pub 8 -->
+                    <div class="pub-card glass-card">
+                        <div class="pub-badge">2024</div>
+                        <div class="pub-content">
+                            <h3 class="pub-title">Enhancing Fraud Detection: Leveraging Amazon SageMaker and Machine Learning Algorithms</h3>
+                            <p class="pub-authors">Gupta, G. K., Rajashekaran, K., & Jain, R.</p>
+                            <p class="pub-journal">Published in: <strong>arXiv preprint arXiv:2411.00001</strong></p>
+                            <a href="https://arxiv.org/abs/2411.00001" target="_blank" class="pub-link-btn">
+                                <span>Read Paper</span>
+                                <!-- External Link SVG -->
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviewer & Honors Section -->
+        <section id="honors" class="honors-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Affiliations, Editorial & Judging</h2>
+                    <div class="section-bar"></div>
+                </div>
+
+                <div class="honors-grid">
+                    <!-- Card 1: Memberships -->
+                    <div class="honor-card glass-card">
+                        <div class="honor-icon">
+                            <!-- Award SVG -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                        </div>
+                        <h3>Professional Affiliations</h3>
+                        <p>Elected member and affiliate of leading scientific and engineering societies driving global technology exchange:</p>
+                        <ul class="honor-list">
+                            <li>
+                                <svg class="honor-list-icon" xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span><strong>Sigma Xi</strong>, The Scientific Research Honor Society (Associate Member, Elected 2024)</span>
+                            </li>
+                            <li>
+                                <svg class="honor-list-icon" xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span><strong>IEEE</strong> (Institute of Electrical and Electronics Engineers) – Professional Member</span>
+                            </li>
+                            <li>
+                                <svg class="honor-list-icon" xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span><strong>ACM</strong> (Association for Computing Machinery) – Professional Member</span>
+                            </li>
+                            <li>
+                                <svg class="honor-list-icon" xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span><strong>IEEE Young Professionals</strong> & <strong>Code Youngstown</strong> Affiliate</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 2: Reviewer -->
+                    <div class="honor-card glass-card">
+                        <div class="honor-icon">
+                            <!-- Shield Check SVG -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 11 2 2 4-4"/></svg>
+                        </div>
+                        <h3>Scientific Peer Reviewer</h3>
+                        <p>Invited reviewer evaluating manuscript submissions for peer-reviewed journals in AI, machine learning, and medical informatics:</p>
+                        <ul class="honor-list">
+                            <li>
+                                <svg class="honor-list-icon" xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span><strong>SoftwareX</strong> (Elsevier Journal)</span>
+                            </li>
+                            <li>
+                                <svg class="honor-list-icon" xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span><strong>BMJ Digital Health & AI</strong> & <strong>Frontiers Journal</strong></span>
+                            </li>
+                            <li>
+                                <svg class="honor-list-icon" xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span><strong>Journal of Medical Internet Research (JMIR)</strong> Publications</span>
+                            </li>
+                            <li>
+                                <svg class="honor-list-icon" xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span><strong>Swarm and Evolutionary Computation</strong> (Elsevier Journal)</span>
+                            </li>
+                            <li>
+                                <svg class="honor-list-icon" xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span><strong>Journal of Artificial Intelligence and Technology (JAIT)</strong></span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 3: Editorial -->
+                    <div class="honor-card glass-card">
+                        <div class="honor-icon">
+                            <!-- Pen Tool SVG -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 3.86-3.86a2 2 0 0 1 2.83 0l3.17 3.17a2 2 0 0 1 0 2.83L12 19Z"/><path d="m5 17-3 3 3-3Z"/><path d="M9 13h4"/></svg>
+                        </div>
+                        <h3>Editorial Leadership</h3>
+                        <p>Appointed board positions coordinating peer selection, publication quality, and content direction for scientific venues:</p>
+                        <ul class="honor-list">
+                            <li>
+                                <svg class="honor-list-icon" xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span><strong>Section Editor</strong> at the <strong>Journal of AI Research for Good</strong></span>
+                            </li>
+                            <li>
+                                <svg class="honor-list-icon" xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span><strong>Editorial Assistant</strong> at the <strong>Journal of Student-Run Clinics</strong></span>
+                            </li>
+                            <li>
+                                <svg class="honor-list-icon" xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span><strong>Program Reviewer</strong> for the <strong>United States Research Software Engineer's Conference (US-RSE)</strong></span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 4: STEM Judging -->
+                    <div class="honor-card glass-card">
+                        <div class="honor-icon">
+                            <!-- Gavel SVG -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m14 5-3-3H4v7l3 3"/><path d="M14 5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 1 0 0-5z"/><path d="m14 10-3.5 3.5"/><path d="m11.5 13.5-5 5A2.5 2.5 0 0 0 10 22l5-5"/></svg>
+                        </div>
+                        <h3>STEM Judge & Panelist</h3>
+                        <p>Invited judge evaluating scientific merit, software innovations, and commercial models at state and national events:</p>
+                        <ul class="honor-list">
+                            <li>
+                                <svg class="honor-list-icon" xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span><strong>Buckeye Science & Engineering Fair</strong> (State pathway to ISEF)</span>
+                            </li>
+                            <li>
+                                <svg class="honor-list-icon" xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span><strong>Ohio State Science Day</strong> (The Ohio Academy of Science)</span>
+                            </li>
+                            <li>
+                                <svg class="honor-list-icon" xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span><strong>Army Educational Outreach Program (eCybermission)</strong> (National STEM)</span>
+                            </li>
+                            <li>
+                                <svg class="honor-list-icon" xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span><strong>Ohio Science Technology Entrepreneur Program (STEP)</strong></span>
+                            </li>
+                            <li>
+                                <svg class="honor-list-icon" xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span><strong>YSU Hackathons</strong> & <strong>QUEST Undergraduate/Graduate Research Day</strong></span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="certifications-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Professional Certifications</h2>
+                    <div class="section-bar"></div>
+                </div>
+
+                <div class="certifications-grid">
+                    <!-- Cert 1 -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 11 2 2 4-4"/></svg>
+                        </div>
+                        <div class="cert-info">
+                            <h4>Rhapsody 7.4 Professional Certification</h4>
+                            <p class="cert-org">Rhapsody Health</p>
+                            <span class="cert-date">Certified: May 1, 2026</span>
+                            <a href="https://www.credential.net/9522b8b6-3d34-4fed-b951-9bd93d54a318#acc.yT2x9FXh" target="_blank" class="cert-link">
+                                <span>Verify Credential</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Cert 2 -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                        </div>
+                        <div class="cert-info">
+                            <h4>Programming with Python</h4>
+                            <p class="cert-org">OpenEDG Python Institute</p>
+                            <span class="cert-date">Certified: June 2024</span>
+                        </div>
+                    </div>
+
+                    <!-- Cert 3 -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                        </div>
+                        <div class="cert-info">
+                            <h4>NLP with Python for Machine Learning</h4>
+                            <p class="cert-org">LinkedIn Learning / AI Specialization</p>
+                            <span class="cert-date">Completed: March 2024</span>
+                        </div>
+                    </div>
+
+                    <!-- Cert 4 -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                        </div>
+                        <div class="cert-info">
+                            <h4>AWS for Developers</h4>
+                            <p class="cert-org">LinkedIn Learning</p>
+                            <span class="cert-date">Completed: 2024</span>
+                        </div>
+                    </div>
+
+                    <!-- Cert 5 -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                        </div>
+                        <div class="cert-info">
+                            <h4>Machine Learning Foundations</h4>
+                            <p class="cert-org">LinkedIn Learning / Python ML Core</p>
+                            <span class="cert-date">Completed: 2024</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-bar"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Info -->
+                    <div class="contact-info-container">
+                        <h3>Let's build something epic</h3>
+                        <p class="contact-info-desc">Have an engineering role, a research collaboration proposal, or want to discuss interoperability standards? Send over a message.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-detail-item">
+                                <div class="detail-icon">
+                                    <!-- Mail SVG -->
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                                </div>
+                                <div class="detail-text">
+                                    <span class="detail-label">Email Me</span>
+                                    <a href="mailto:gaurav.ma.gg@gmail.com" class="detail-val">gaurav.ma.gg@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <div class="detail-icon">
+                                    <!-- Map Pin SVG -->
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                                </div>
+                                <div class="detail-text">
+                                    <span class="detail-label">Location</span>
+                                    <span class="detail-val">Youngstown, Ohio, USA</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <!-- GitHub SVG -->
+                            <a href="http://github.com/gkgupta11k" target="_blank" class="social-btn" aria-label="GitHub">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                            </a>
+                            <!-- LinkedIn SVG -->
+                            <a href="http://linkedin.com/in/gaurav-k-gupta-488b87160/" target="_blank" class="social-btn" aria-label="LinkedIn">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                            </a>
+                            <!-- Google Scholar SVG -->
+                            <a href="https://scholar.google.com/scholar?q=author:%22Gaurav+Kumar+Gupta%22+Youngstown" target="_blank" class="social-btn" aria-label="Google Scholar" title="Google Scholar Profile">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+                            </a>
+                            <!-- ORCID Brand SVG -->
+                            <a href="https://orcid.org/0009-0002-7608-7256" target="_blank" class="social-btn" aria-label="ORCID" title="ORCID Profile">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="lucide lucide-orcid"><circle cx="12" cy="12" r="10" fill="#A6CE39" stroke="none"/><text x="12" y="15.5" font-size="10.5" font-weight="bold" font-family="Arial" fill="white" text-anchor="middle">iD</text></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-container glass-card">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group-row">
+                                <div class="form-group">
+                                    <label for="form-name">Your Name</label>
+                                    <input type="text" id="form-name" required placeholder="John Doe">
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-email">Your Email</label>
+                                    <input type="email" id="form-email" required placeholder="john@example.com">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                    <input type="text" id="form-subject" required placeholder="Project Collaboration">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" required rows="5" placeholder="Hi Gaurav, I read your paper on LLMs in clinical diagnosis and would love to collaborate..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span>Send Message</span>
+                                <!-- Send SVG -->
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send"><line x1="22" x2="11" y1="2" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                            </button>
+                        </form>
+                        <div id="form-success-msg" class="form-success-msg hidden">
+                            <div class="success-icon">
+                                <!-- Check Circle SVG -->
+                                <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            </div>
+                            <h3>Message Sent Successfully!</h3>
+                            <p>Thank you for reaching out. I'll get back to you within 24 hours.</p>
+                            <button id="form-reset-btn" class="btn btn-secondary">Send another message</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="footer-copy">&copy; 2026 Gaurav K. Gupta. All rights reserved.</p>
+            <div class="footer-nav">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#publications">Publications</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
